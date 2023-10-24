@@ -29,21 +29,21 @@ CanUseUnversionedPropertySerialization=False
 ![image](https://github.com/pseudoregalia-modding/wardrobe-extender/assets/1682215/8075b6d1-6ea1-4e07-9586-5d139659e93d)
 
 4. Import your custom mesh to `Content/Meshes/Characters` inside the project.
-4. For the materials that were carried over from your Import/Export, rename them to their respective names in the game and create Material Instances. Link these new instances to their proper slots.
-5. Recreate the game's original asset file structure. Ensure dependencies and their instances match the file locations found in game.
+5. For the materials that were carried over from your Import/Export, rename them to their respective names in the game and create Material Instances. Link these new instances to their proper slots.
+6. Recreate the game's original asset file structure. Ensure dependencies and their instances match the file locations found in game.
 
 This could look something like this, but only recreate the folders that you need.
 
 ![image](https://github.com/pseudoregalia-modding/wardrobe-extender/assets/1682215/76533500-9c68-4386-ac9d-5a844db63a48)
 
-6. Under the Content folder, right-click and create a new `Data Asset` (found under Miscellaneous). Select `PrimaryAssetLabel`.
-7. Rename the new Data Asset whatever you want, but preferably the mod name.
-8. Change Chunk ID to anything 1 or higher, same for Priority.
+7. Under the Content folder, right-click and create a new `Data Asset` (found under Miscellaneous). Select `PrimaryAssetLabel`.
+8. Rename the new Data Asset whatever you want, but preferably the mod name.
+9. Change Chunk ID to anything 1 or higher, same for Priority.
 
 ![image](https://github.com/pseudoregalia-modding/wardrobe-extender/assets/1682215/380aee6f-98e9-4278-8ce1-0c7a60ec45fb)
 
-9. Under `Explicit Assets`, add the mesh skeleton that you edited. Exclude any extra skeletons unless you edited the base skeleton.
-10. At the top, select **Platforms > Windows > Package Project**.
+10. Under `Explicit Assets`, add the mesh skeleton that you edited. Exclude any extra skeletons unless you edited the base skeleton.
+11. At the top, select **Platforms > Windows > Package Project**.
 
 ![image](https://github.com/pseudoregalia-modding/wardrobe-extender/assets/1682215/65048b1a-73f5-4fc0-bc32-24b787d30ea3)
 
