@@ -49,6 +49,8 @@ Ideally, your project will have two `*.pak` files in the `<project>/Windows/<pro
 Chunk0 is usually the starter content made when you created your project. 
 The other chunk will be whatever ChunkID you assigned in your Data Asset.
 
+![image](https://github.com/pseudoregalia-modding/wardrobe-extender/assets/1682215/f851c8cb-734d-4c7f-bd5d-3767a473d289)
+
 1. Go to the game's Content folder and create a new folder called `outfits` or run wardrobe-extender.exe at least once. This should be in the same place as the game's file `pseudoregalia-Windows.pak` is located, e.g. `C:\Program Files (x86)\Steam\steamapps\common\Pseudoregalia\pseudoregalia\Content\Paks\`
 2. Take your custom .pak and add it to the `outfits` subfolder. 
 3. Run wardrobe-extender.exe again.
