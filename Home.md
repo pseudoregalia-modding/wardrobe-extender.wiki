@@ -55,6 +55,10 @@ The other chunk will be whatever ChunkID you assigned in your Data Asset.
 
 ![image](https://github.com/pseudoregalia-modding/wardrobe-extender/assets/1682215/c00a00aa-2542-4476-b9e5-af8932ee5717)
 
-2. Take your custom .pak (e.g. "pakchunk1337-Windows.pak" in this example) and add it to the `outfits` subfolder. 
+2. Take your custom .pak (e.g. `pakchunk1337-Windows.pak` in this example) and add it to the `outfits` subfolder. 
+
+**Note:** You should never be copying over the "zero" chunk, i.e. `pakchunk0-Windows.pak`! If you only get that, something is likely wrong with your Data Asset. Try setting it to "Label Assets in my Directory" and putting it in the same place as the outfit assets in your project.
+If you **don't** get anything that resembles these "pakchunk" files in your `.../Content/Paks/` output, check your project settings again.
+
 3. Run wardrobe-extender.exe again.
 4. Launch the game and verify it works.
