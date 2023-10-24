@@ -8,7 +8,7 @@ In your Unreal project put your model in the `Content/Meshes/Characters` folder 
 
 ### Section 1: Ripping and Modeling
 
-1. Unpak pseudoregalia-Windows.pak using umodel_materials_ue5.exe or FModel and export the character skeleton/mesh for the outfit you want to modify.
+1. Unpak pseudoregalia-Windows.pak using **umodel_materials_ue5.exe** or [FModel](https://fmodel.app/) ([GitHub](https://fmodel.app/github)) and export the character skeleton/mesh for the outfit you want to modify.
 2. Open Blender, go to World Settings, and change Unit measurements to Metric with a scale of 0.01 (centimeters).
 3. Use [this](https://github.com/matyalatte/blender3d_import_psk_psa) or [this](https://github.com/DarklightGames/io_scene_psk_psa/releases) Blender plugin to import the PSK. Uncheck Scale Down. Optionally check Reorient bones.
 4. Modify your mesh as you see fit. Ensure the Armature is called 'Armature', and the skeleton name matches the original mesh's name.
