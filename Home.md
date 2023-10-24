@@ -15,7 +15,10 @@ In your Unreal project put your model in the `Content/Meshes/Characters` folder 
 5. Export your finished model to FBX.
 
 ### Section 2: Creating an Unreal Project and Packaging
-1. Create a new unreal project for your mod. Because of chunking, the project **must** be named `pseudoregalia`!
+1. Create a new unreal project for your mod.
+
+**Note:** Because of chunking, the project **must** be named `pseudoregalia`!
+
 2. Since game has Serialization disabled, go to your project folder. Under `<project>/Config/` open `DefaultEngine.ini` and add the following to the top:
 ```
 [Core.System]
