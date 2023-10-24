@@ -1,0 +1,42 @@
+Welcome to the wardrobe-extender wiki!
+
+# How to create outfits for use with wardrobe-extender
+
+To make custom outfits for this, you must package them with Unreal Editor 5.1. 
+
+In your Unreal project put your model in the `Content/Meshes/Characters` folder where the rest of Sybil's models would be located. Please don't replace anything since that's what this program wants to avoid. Package as you normally do and name your pak exactly what you named your mesh (this is used for display as well so a snake_case scheme is suggested since underscores are replaced with spaces by the program)
+
+### Section 1: Ripping and Modeling
+
+1. Unpak pseudoregalia-Windows.pak using umodel_materials_ue5.exe or FModel and export the character skeleton/mesh for the outfit you want to modify.
+2. Open Blender, go to World Settings, and change Unit measurements to Metric with a scale of 0.01 (centimeters).
+3. Use [this](https://github.com/matyalatte/blender3d_import_psk_psa) or [this](https://github.com/DarklightGames/io_scene_psk_psa/releases) Blender plugin to import the PSK. Uncheck Scale Down. Optionally check Reorient bones.
+4. Modify your mesh as you see fit. Ensure the Armature is called 'Armature', and the skeleton name matches the original mesh's name.
+5. Export your finished model to FBX.
+
+### Section 2: Creating an Unreal Project and Packaging
+1. Create a new unreal project for your mod.
+2. Since game has Serialization disabled, go to your project folder. Under `<project>/Config/` open `DefaultEngine.ini` and add the following to the top:
+```
+[Core.System]
+CanUseUnversionedPropertySerialization=False
+```
+3. Launch your project and go to Edit > Project Settings > Packaging. **Uncheck** `Use Io Store` and **check** `Generate Chunks`.
+4. For the materials that were carried over from your Import/Export, rename them to their respective names in the game and create Material Instances. Link these new instances to their proper slots.
+5. Recreate the game's original asset file structure. Ensure dependencies and their instances match the file locations found in game.
+6. Under the Content folder, right-click and create a new `Data Asset` (found under Miscellaneous). Select `PrimaryAssetLabel`.
+7. Rename the new Data Asset whatever you want, but preferably the mod name.
+8. Change Chunk ID to anything 1 or higher, same for Priority.
+9. Under `Explicit Assets`, add the mesh skeleton that you edited. Exclude any extra skeletons unless you edited the base skeleton.
+10. At the top, select **Platforms > Windows > Package Project**.
+
+### Section 3: Uploading to the Game
+
+Ideally, your project will have two `*.pak` files in the `<project>/Windows/<project>/Content/Paks` folder. 
+Chunk0 is usually the starter content made when you created your project. 
+The other chunk will be whatever ChunkID you assigned in your Data Asset.
+
+1. Go to the game's Content folder and create a new folder called `outfits` or run wardrobe-extender.exe at least once. This should be in the same place as the game's file `pseudoregalia-Windows.pak` is located, e.g. `C:\Program Files (x86)\Steam\steamapps\common\Pseudoregalia\pseudoregalia\Content\Paks\`
+2. Take your custom .pak and add it to the `outfits` subfolder. 
+3. Run wardrobe-extender.exe again.
+4. Launch the game and verify it works.
