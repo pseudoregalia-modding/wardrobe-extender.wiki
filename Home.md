@@ -35,6 +35,9 @@ This could look something like this, but only recreate the folders that you need
 6. Under the Content folder, right-click and create a new `Data Asset` (found under Miscellaneous). Select `PrimaryAssetLabel`.
 7. Rename the new Data Asset whatever you want, but preferably the mod name.
 8. Change Chunk ID to anything 1 or higher, same for Priority.
+
+![image](https://github.com/pseudoregalia-modding/wardrobe-extender/assets/1682215/380aee6f-98e9-4278-8ce1-0c7a60ec45fb)
+
 9. Under `Explicit Assets`, add the mesh skeleton that you edited. Exclude any extra skeletons unless you edited the base skeleton.
 10. At the top, select **Platforms > Windows > Package Project**.
 
