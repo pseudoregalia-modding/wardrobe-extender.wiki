@@ -28,6 +28,7 @@ CanUseUnversionedPropertySerialization=False
 
 ![image](https://github.com/pseudoregalia-modding/wardrobe-extender/assets/1682215/8075b6d1-6ea1-4e07-9586-5d139659e93d)
 
+4. Import your custom mesh to `Content/Meshes/Characters` inside the project.
 4. For the materials that were carried over from your Import/Export, rename them to their respective names in the game and create Material Instances. Link these new instances to their proper slots.
 5. Recreate the game's original asset file structure. Ensure dependencies and their instances match the file locations found in game.
 
