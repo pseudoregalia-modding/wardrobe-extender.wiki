@@ -2,19 +2,35 @@ Welcome to the wardrobe-extender wiki!
 
 # How to create outfits for use with wardrobe-extender
 
-To make custom outfits for this, you must package them with Unreal Editor 5.1. 
+To make custom outfits for Pseudoregalia, you must package them with Unreal Editor 5.1. 
 
 In your Unreal project put your model in the `Content/Meshes/Characters` folder where the rest of Sybil's models would be located. Please don't replace anything since that's what this program wants to avoid. Package as you normally do and name your pak exactly what you named your mesh (this is used for display as well so a snake_case scheme is suggested since underscores are replaced with spaces by the program)
 
-### Section 1: Ripping and Modeling
+### Section 1: Ripping
 
-1. Unpak pseudoregalia-Windows.pak using **umodel_materials_ue5.exe** or [FModel](https://fmodel.app/) ([GitHub](https://fmodel.app/github)) and export the character skeleton/mesh for the outfit you want to modify.
-2. Open Blender, go to World Settings, and change Unit measurements to Metric with a scale of 0.01 (centimeters).
-3. Use [this](https://github.com/matyalatte/blender3d_import_psk_psa) or [this](https://github.com/DarklightGames/io_scene_psk_psa/releases) Blender plugin to import the PSK. Uncheck Scale Down. Optionally check Reorient bones.
-4. Modify your mesh as you see fit. Ensure the Armature is called 'Armature', and the skeleton name matches the original mesh's name.
-5. Export your finished model to FBX.
+1. Unpak pseudoregalia-Windows.pak using **umodel_materials_ue5.exe** or [FModel](https://fmodel.app/) ([GitHub](https://fmodel.app/github)) and export the character skeleton/mesh for the outfit you want to modify. For example, if you want to modify Sybil's starting model, the skeletal mesh for that would be at `/Game/Meshes/Characters/dreamLady_Min.uasset`.
+1. Open Blender, go to World Settings, and change Unit measurements to Metric with a scale of 0.01 (centimeters).
+    1. In Blender 3.6, this is in the toolbar on the right, under the Scene icon.
+1. Use [matyalatte's](https://github.com/matyalatte/blender3d_import_psk_psa) or [DarklightGames'](https://github.com/DarklightGames/io_scene_psk_psa/releases) Blender plugin to import the PSK.
+    1. Notes on using matyalatte's plugin:
+        1. Uncheck Scale Down
+        1. Optionally check Reorient Bones
+        1. Crashes in Blender 3.6 when you switch to Modeling mode
+    1. Notes on using DarklightGames' plugin:
+        1. Works on Blender 3.6
 
-### Section 2: Creating an Unreal Project and Packaging
+### Section 2: Modeling
+
+At this point you can modify the mesh as you see fit.
+
+Here are some tips:
+
+1. Textures are not automatically imported with the skeletal mesh. If you want to start with the original texture (rather than making your own from scratch), you will have to manually export the textures from the game and import them into Blender to see them on the model. Sybil's body texture can be found at `Content/MatTex/Textures/Characters/playerTexTemp.uasset` and her face texture can be found at `Content/MatTex/Materials/Characters/sybilFaceTextures.uasset`.
+    1. Once you have these exported to PNG or TGA or something, they are ready to import into Blender. For Blender 3.6, go into the Shading tab, select the mesh, and you should see a node graph in the bottom. You can cycle through the different material slots (for Sybil, there are 4: eyes, mouth, body, hands/feet). To import the appropriate texture, drag off the Base Color input on the Principled BSDF node and search for the Image Texture node. Once created, click Open in the Image Texture node and browse to the textures you ripped from the game.
+
+When you're ready to package your outfit to load into the game, export your finished model to FBX. It's a good idea to make sure you have the entire pipeline down before you put a lot of work into your model, so feel free to move on to the next section even if you're not done modeling. You can always come back and finish your model later.
+
+### Section 3: Creating an Unreal Project and Packaging
 1. Create a new unreal project for your mod.
 
 **Note:** Because of chunking, the project **must** be named `pseudoregalia`!
@@ -47,7 +63,7 @@ This could look something like this, but only recreate the folders that you need
 
 ![image](https://github.com/pseudoregalia-modding/wardrobe-extender/assets/1682215/65048b1a-73f5-4fc0-bc32-24b787d30ea3)
 
-### Section 3: Uploading to the Game
+### Section 4: Uploading to the Game
 
 Ideally, your project will have two `*.pak` files in the `<project>/Windows/<project>/Content/Paks` folder. 
 Chunk0 is usually the starter content made when you created your project. 
