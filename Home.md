@@ -16,6 +16,7 @@ In your Unreal project put your model in the `Content/Meshes/Characters` folder 
         1. Uncheck Scale Down
         1. Warning: do not check Reorient Bones, this can screw up the skeleton.
         1. Crashes in Blender 3.6 when you switch to Modeling mode
+        1. Works on Blender 2.93
     1. Notes on using DarklightGames' plugin:
         1. Works on Blender 3.6
 
