@@ -14,7 +14,7 @@ In your Unreal project put your model in the `Content/Meshes/Characters` folder 
 1. Use [matyalatte's](https://github.com/matyalatte/blender3d_import_psk_psa) or [DarklightGames'](https://github.com/DarklightGames/io_scene_psk_psa/releases) Blender plugin to import the PSK.
     1. Notes on using matyalatte's plugin:
         1. Uncheck Scale Down
-        1. Optionally check Reorient Bones
+        1. Warning: do not check Reorient Bones, this can screw up the skeleton.
         1. Crashes in Blender 3.6 when you switch to Modeling mode
     1. Notes on using DarklightGames' plugin:
         1. Works on Blender 3.6
