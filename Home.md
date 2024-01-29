@@ -9,6 +9,7 @@ In your Unreal project put your model in the `Content/Meshes/Characters` folder 
 ### Section 1: Ripping
 
 1. Unpak pseudoregalia-Windows.pak using **umodel_materials_ue5.exe** or [FModel](https://fmodel.app/) ([GitHub](https://fmodel.app/github)) and export the character skeleton/mesh for the outfit you want to modify. For example, if you want to modify Sybil's starting model, the skeletal mesh for that would be at `/Game/Meshes/Characters/dreamLady_Min.uasset`.
+    1. When using FModel, make sure to set the Unreal Engine version in Settings > UE Versions to 5.1 (GAME_UE5_1 (536870928))
 1. Open Blender, go to World Settings, and change Unit measurements to Metric with a scale of 0.01 (centimeters).
     1. In Blender 3.6, this is in the toolbar on the right, under the Scene icon.
 1. Use [matyalatte's](https://github.com/matyalatte/blender3d_import_psk_psa) or [DarklightGames'](https://github.com/DarklightGames/io_scene_psk_psa/releases) Blender plugin to import the PSK.
